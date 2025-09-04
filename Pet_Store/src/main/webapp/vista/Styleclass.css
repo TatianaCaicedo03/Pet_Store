@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+body, html {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-image: url("img/Fondo1.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.log {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.log img {
+    width: 300px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.log img:hover {
+    transform: scale(1.05);
+}
