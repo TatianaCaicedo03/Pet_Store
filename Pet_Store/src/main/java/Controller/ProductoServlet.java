@@ -34,6 +34,7 @@ public class ProductoServlet extends HttpServlet {
 	 * @see HttpServlet#doGet(HttpServletRequest request, HttpServletResponse
 	 *      response)
 	 */
+	//Metodo  que el contenedor llama cuando llega una peticion HTTP POST
 	protected void doGet(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
 		// Recuperar parámetros del formulario
@@ -43,8 +44,10 @@ public class ProductoServlet extends HttpServlet {
 		String precio = request.getParameter("precio");
 		// Producto producto = new Producto(codigo_barras, nombre_producto,
 		// marca,precio);
-
+    
 		try (Connection conn = Conexion.conectarMySQL()) {
+			//si el objeto coneccion conecta a la base de datos se da el script de de el inset y se insertan los datos del formulario
+			//a la base de datos y se registran.
 			String sql = "Insert into tbl_productos (codigo_barras,nombre_producto,marca,precio)VALUES (?,?,?,?)";
 			PreparedStatement pst = conn.prepareStatement(sql);
 			pst = conn.prepareStatement(sql);
@@ -57,6 +60,13 @@ public class ProductoServlet extends HttpServlet {
 
 			if (filas > 0) {
 				response.getWriter().print("Producto resgistrado en la base de datos");
+				
+				
+				
+				
+				
+				//en caso de que la funcion no se cumpla se envian los sigientes mensajes o ExCEPTIONES.
+				
 			} else {
 				response.getWriter().print("No se pudo registar el producto");
 			}

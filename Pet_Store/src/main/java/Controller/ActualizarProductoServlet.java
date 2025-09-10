@@ -5,6 +5,7 @@ import jakarta.servlet.annotation.WebServlet;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
+import modelo.NotificacionCorreo;
 import modelo.Producto;
 
 import java.io.IOException;
@@ -51,6 +52,12 @@ public class ActualizarProductoServlet extends HttpServlet {
         if (dao.actualizar(p)) {
             // Manda mensaje a la misma vista
             request.setAttribute("mensaje", "✅ Producto actualizado correctamente");
+            
+           // NotificacionCorreo  ntf =  new NotificacionCorreo();
+          //  String cuerpo = String.format("Nombre : s%" + nombre_producto) + "Nombre : s%" + codigo_barras;
+            
+           // ntf.enviarNotificacion("Se ha actualizado el producto: ", cuerpo);
+            
         } else {
             request.setAttribute("mensaje", "❌ Error al actualizar el producto");
         }

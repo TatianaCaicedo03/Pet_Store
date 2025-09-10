@@ -4,7 +4,7 @@ body, html {
     height: 100%;
     margin: 0;
     padding: 0;
-    background-image: url("img/Fondo1.png");
+    background-image: url("Fondo1.png");
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;

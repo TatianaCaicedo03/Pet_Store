@@ -39,6 +39,9 @@ public class LoginServlet extends HttpServlet {
 	 * @see HttpServlet#doPost(HttpServletRequest request, HttpServletResponse response)
 	 */
 	protected void doPost(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {
+		//Creamos un objeto para validar la informacion de la operacion dao,
+		// hacemos una validacion con el id_rol para dirigir a la pagina correspondiente segun el rol
+		
 		 String usuario = request.getParameter("usuario");
 	        String contrasena = request.getParameter("contrasena");
 
@@ -51,13 +54,14 @@ public class LoginServlet extends HttpServlet {
 
 	            // Redirigir según el rol
 	            if (u.getId_rol() == 1) {
-	                response.sendRedirect("vista/Producto.jsp");
+	                response.sendRedirect("vista/VistaAdmin.jsp");
 	            } else if (u.getId_rol() == 2) {
 	                response.sendRedirect("empleado.jsp");
 	            }
 	        } else {
+	        	
 	            request.setAttribute("error", "Usuario o contraseña incorrectos");
-	            request.getRequestDispatcher("../Login.jsp").forward(request, response);
+	            request.getRequestDispatcher("Login.jsp").forward(request, response);
 	        }
 	    }
 	

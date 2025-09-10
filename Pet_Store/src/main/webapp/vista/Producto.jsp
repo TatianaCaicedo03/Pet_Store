@@ -19,9 +19,8 @@
 <body class="bg-light">
     <div class="container py-4">
         <div class="mb-3">
-            <a href="../index.jsp" class="btn btn-outline-primary">⬅ Volver</a>
+            <a href="VistaAdmin.jsp" class="btn btn-outline-primary">⬅ Volver</a>
         </div>
-
         <h2 class="text-center text-primary fw-bold mb-4">⚙ Configuración de Registros</h2>
 
         <!-- Registrar producto -->

@@ -19,7 +19,8 @@ public class EliminarProducto extends HttpServlet {
 	@Override
 	protected void doPost(HttpServletRequest request, HttpServletResponse response)
 			throws ServletException, IOException {
-
+//Funcion que nos permite eliminar un producto en la base de datos desde el proyecto web,
+//Donde si esta funcion no se cumple segun en el Dao.eliminar,  entonces manda Excptiones impidiendo esta accion
 		try {
 			int codigo_barras = Integer.parseInt(request.getParameter("codigo_barras"));
 			boolean eliminado = dao.eliminar(codigo_barras);

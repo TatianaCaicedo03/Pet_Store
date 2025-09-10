@@ -2,7 +2,7 @@
 
 /* Aplica un fondo de imagen */
 body {
-	background-image: url('img/Fondo1.png');
+	background-image: url('Fondo1.png');
 	/* */
 	background-size: cover;
 	/* Ajusta la imagen para cubrir toda la pantalla */
@@ -17,7 +17,7 @@ body {
 }
 
 body {
-	background-image: url(img/fondo-pet.jpg);
+	background-image: url(Fondo1.jpg);
 	background-size: cover;
 	background-repeat: no-repeat;
 	background-position: center;

@@ -83,7 +83,7 @@ public class buscarProducto extends HttpServlet {
             }
 
             out.println("<div class='text-center mt-4'>");
-            out.println("<a href='/Producto.jsp' class='btn btn-outline-primary'>🔙 Volver</a>");
+            out.println("<a href='Producto.jsp' class='btn btn-outline-primary'> Volver</a>");
             out.println("</div>");
 
             out.println("</div>");
